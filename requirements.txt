@@ -1,0 +1,25 @@
+langchain
+langgraph
+tiktoken
+python-dotenv
+langchain-groq
+langchain-community
+faiss-cpu
+sentence-transformers
+tavily-python
+pymongo
+fastapi
+requests
+uvicorn
+bs4
+PyMuPDF  # or fitz
+pdfplumber
+tqdm
+typing-extensions
+beautifulsoup4
+requests
+chromadb
+pydantic
+streamlit
+openai
+langchain-openai
